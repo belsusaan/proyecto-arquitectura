@@ -1,0 +1,21 @@
+services:
+  frontend:
+    build: ./web-app
+    ports:
+      - "5173:5173"
+    networks:
+      - front-tier
+      - back-tier
+
+  backend:
+    build: ./server
+    volumes:
+      - db-data:/app/data
+    networks:
+      - back-tier
+
+# Falta DB
+
+volumes:
+  db-data:
+    driver: local
