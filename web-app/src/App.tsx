@@ -4,7 +4,7 @@ function App() {
 
   return (
     <>
-      <h1>PetCare</h1>
+      <h1>Proyecto</h1>
     </>
   )
 }
